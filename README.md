@@ -10,17 +10,17 @@ A food, training and weight diary for the phone. The interface is in Italian.
 
 </div>
 
-> Showcase repository: presentation and screenshots only. The source code is in a private repository. All screenshots use an invented demo profile.
+> This repository contains a description and screenshots. The source code is private. All screenshots use a made-up demo profile.
 
 ## What it does
 
-- **Food diary**: logs single foods and computes calories and macros, from a database of over 230 Italian foods
+- **Food diary**: records foods and calculates calories and macros using a database of over 230 Italian foods
 - **Food comparison**: up to three foods side by side, per 100 g or per portion
-- **Gym log**: exercises, sets and weights, starting from the values of the last session
-- **Running and walking**: speed, pace and estimated calories from the ACSM equations
-- **Weight and body composition**: trend against a goal
+- **Gym log**: records exercises, sets and weights, using the last session as a starting point
+- **Running and walking**: shows speed, pace and estimated calories using the ACSM equations
+- **Weight and body composition**: tracks changes against a goal
 - **Apple Health**: an iPhone shortcut sends steps, calories burned and weight
-- **Offline use**: changes are saved on the phone and synchronised when the connection returns
+- **Offline use**: saves changes on the phone and syncs them when the connection returns
 
 <table>
 <tr>
@@ -41,11 +41,11 @@ A food, training and weight diary for the phone. The interface is in Italian.
 
 ## Role of AI
 
-The app started from an idea, without knowing the languages it is written in. AI coding agents (Claude Code, Codex) wrote the code, and the food and award icons are AI generated. I decided what to build, the data and the rules, and directed the work one revision after another.
+The app started from an idea, without knowledge of the languages it uses. The work involved choosing features, data and rules, then testing and revising the app, revision after revision. AI coding agents (Claude Code, Codex) wrote the code. The food and award icons are AI generated.
 
 ## Limits
 
-Calories and activity estimates are approximations. The app is a personal project, not a medical tool.
+Calorie and activity estimates are approximate. The app is a personal project, not a medical tool.
 
 ---
 
