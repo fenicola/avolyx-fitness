@@ -41,7 +41,7 @@ A food, training and weight diary for the phone. The interface is in Italian.
 
 ## Role of AI
 
-I decide features, data and rules. AI coding agents (Claude Code, Codex) wrote most of the code, and the food and award icons are AI generated.
+The app started from an idea, without knowing the languages it is written in. AI coding agents (Claude Code, Codex) wrote the code, and the food and award icons are AI generated. I decided what to build, the data and the rules, and directed the work one revision after another.
 
 ## Limits
 
